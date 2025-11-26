@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "todo-server": {
+      "command": "python3",
+      "args": ["${workspaceFolder}/server.py"]
+    }
+  }
+}
